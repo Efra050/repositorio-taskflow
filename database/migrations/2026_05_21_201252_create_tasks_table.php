@@ -17,7 +17,7 @@ return new class extends Migration
             $table->string('title');
             $table->text('status');
             $table->foreignId('project_id');
-            $table->timestamps();
+            $table->timestamps(); 
         });
     }
 
