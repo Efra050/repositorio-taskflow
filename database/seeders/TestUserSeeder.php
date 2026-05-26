@@ -5,6 +5,7 @@ namespace Database\Seeders;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 use App\Models\User;
+
 class TestUserSeeder extends Seeder
 {
     /**
@@ -13,10 +14,9 @@ class TestUserSeeder extends Seeder
     public function run(): void
     {
         User::factory()->create([
-            'name' => 'Efrain',
-            'email' => 'efra@example.com',
-            'password' => bcrypt('0000'),
+            'name' => 'Test User',
+            'email' => 'test@example.com',
+            'password' => bcrypt('password'),
         ]);
-        $this->call(TestUserSeeder::class);
     }
 }

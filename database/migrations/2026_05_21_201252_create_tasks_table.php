@@ -1,6 +1,5 @@
 <?php
 
-use Composer\XdebugHandler\Status;
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;
@@ -16,7 +15,7 @@ return new class extends Migration
             $table->id();
             $table->string('title');
             $table->text('status');
-            $table->foreignId('project_id');
+            $table->foreignId('project_id')->constrained('projects')->onDelete('cascade');
             $table->timestamps(); 
         });
     }
